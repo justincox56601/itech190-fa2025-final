@@ -1,0 +1,28 @@
+The main focus of this test is to test your ability to fork a repo,
+clone it down to your machine, make changes, and push it back up to
+Github.
+
+The actual coding should be fairly straight forward
+
+remove the command 'pass' from the main function.  that is just a 
+placeholder so the program will compile the empty function without
+error.
+
+1) inside the main function, ask the user to input their:
+    name, 
+    favorite food,
+    age
+
+2) print out "hello name, your favorite food is fav_food"  Obviously
+replace name and fav_food with the values the user inputs
+
+3) print out "You are currently age years old. But in 10 years you 
+will be age+10 years old.  Again change age to what was input, and 
+age+10 to what was entered plus 10.
+
+the function for getting input from the user is:
+varaible = input("message to user")
+
+once you have completed the simple program, and it runs, push it back
+up to Github.  Then submit to me the address of the repo so I can 
+grade it.
